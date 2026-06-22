@@ -1,0 +1,158 @@
+:root {
+  color-scheme: light;
+  --bg: #f4f6f8;
+  --panel: #ffffff;
+  --text: #17202a;
+  --muted: #667085;
+  --accent: #2563eb;
+  --accent-dark: #1d4ed8;
+  --border: #d9e1ec;
+  --done: #16a34a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  width: min(92vw, 560px);
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 18px 40px rgba(23, 32, 42, 0.08);
+}
+
+.header {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.eyebrow,
+#today {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+h1 {
+  margin: 4px 0 0;
+  font-size: 32px;
+  line-height: 1.1;
+}
+
+.form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+input,
+button {
+  height: 44px;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+input {
+  width: 100%;
+  border: 1px solid var(--border);
+  padding: 0 12px;
+}
+
+button {
+  border: 0;
+  background: var(--accent);
+  color: #ffffff;
+  padding: 0 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--accent-dark);
+}
+
+.habit-list {
+  display: grid;
+  gap: 10px;
+}
+
+.habit {
+  display: grid;
+  grid-template-columns: auto 1fr auto auto;
+  gap: 10px;
+  align-items: center;
+  min-height: 58px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.habit input {
+  width: 20px;
+  height: 20px;
+}
+
+.habit-name {
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.streak {
+  color: var(--muted);
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.delete {
+  background: #e11d48;
+}
+
+.delete:hover {
+  background: #be123c;
+}
+
+.empty {
+  border: 1px dashed var(--border);
+  border-radius: 8px;
+  color: var(--muted);
+  padding: 20px;
+  text-align: center;
+}
+
+@media (max-width: 520px) {
+  .app {
+    padding: 18px;
+  }
+
+  .header {
+    display: block;
+  }
+
+  .form {
+    grid-template-columns: 1fr;
+  }
+
+  .habit {
+    grid-template-columns: auto 1fr auto;
+  }
+
+  .streak {
+    grid-column: 2 / -1;
+  }
+}
+

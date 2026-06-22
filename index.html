@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Habit Tracker</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="header">
+        <div>
+          <p class="eyebrow">Today</p>
+          <h1>Habit Tracker</h1>
+        </div>
+        <p id="today"></p>
+      </section>
+
+      <form id="habit-form" class="form">
+        <input id="habit-input" type="text" placeholder="Add a habit" maxlength="40" required />
+        <button type="submit">Add</button>
+      </form>
+
+      <section id="habit-list" class="habit-list" aria-live="polite"></section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
